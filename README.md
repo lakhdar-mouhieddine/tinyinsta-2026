@@ -203,6 +203,6 @@ Estimation à partir des journaux :
 | Lectures Datastore | ≈ 2 M entités | Partie 1 : ≈ 120 000 (F < 30) + ≈ 375 000 (F ≥ 30) ; partie 2 : ≈ 34 000 timelines × 21 ≈ 720 000 ; partie 3 : ≈ 35 000 timelines × 21 ≈ 735 000 |
 | Heures d'instance | ≈ 3 h équivalent B1 | fixed1/2/4 et fixed1t8 en B1, fixed1t8b4 en B4 (≈ 4× le prix), plus la version par défaut F1 |
 
-Coût relevé sur la page Facturation le 27/11/2026 à 21h30 : **0 €**. Ce chiffre est provisoire : les rapports de facturation ont jusqu'à 24 h de retard, et une partie de l'usage est couverte par le quota gratuit quotidien de Datastore. Estimation à partir des volumes ci-dessus : lectures ≈ 2 M × 0,06 $ / 100 000 ≈ 1,2 $ ; écritures ≈ 440 000 × 0,18 $ / 100 000 ≈ 0,8 $ ; instances ≈ 0,3 $ ; soit **environ 2 à 2,5 $**, dans la fourchette annoncée par le sujet. Alerte budgétaire configurée à 20 $.
+Coût réel relevé sur la page Facturation le 27/11/2026 à 21h45 : **0,95 €** de crédits consommés (269,43 € → 268,48 €). C'est moins que notre estimation (≈ 2 à 2,5 $, calculée au tarif plein : lectures ≈ 1,2 $, écritures ≈ 0,8 $, instances ≈ 0,3 $), car une partie est couverte par les quotas gratuits quotidiens (Datastore, heures d'instance), et les dernières heures peuvent ne pas être encore facturées (jusqu'à 24 h de retard). Alerte budgétaire configurée à 20 $.
 
 Après la correction, toutes les versions `fixed*` ont été arrêtées. La version par défaut et les jeux de données sont gardés jusqu'à la fin de la correction, puis seront supprimés (`gcloud app versions delete`, `seed_exact.py --purge`).
