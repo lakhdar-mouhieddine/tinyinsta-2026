@@ -1,0 +1,2 @@
+30 values -> OK, 20 posts
+31 values -> ERROR: 400 IN supports up to 30 values. There are 31 values in the IN filter in your query.
