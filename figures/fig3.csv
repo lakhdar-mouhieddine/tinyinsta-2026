@@ -1,0 +1,22 @@
+version,C_users,requests,failures,instances_seen,throughput_req_s,latency_ms_median,server_ms_median
+before: 1 sync worker,1,862,0,1,21.7,42.6,27.1
+before: 1 sync worker,2,863,0,1,21.8,91.3,29.0
+before: 1 sync worker,4,991,0,1,25.1,151.7,27.3
+before: 1 sync worker,8,814,0,1,20.7,377.1,29.6
+before: 1 sync worker,16,893,0,1,22.9,642.3,27.2
+before: 1 sync worker,32,796,0,1,20.7,1504.1,29.4
+before: 1 sync worker,64,803,0,1,22.2,2838.0,29.3
+"after: 1 worker, 8 threads",1,913,0,1,23.0,38.5,25.1
+"after: 1 worker, 8 threads",2,933,0,1,23.6,83.3,26.1
+"after: 1 worker, 8 threads",4,863,0,1,21.8,182.1,27.3
+"after: 1 worker, 8 threads",8,919,0,1,23.4,331.1,26.0
+"after: 1 worker, 8 threads",16,909,0,1,23.3,655.3,26.5
+"after: 1 worker, 8 threads",32,898,0,1,23.4,1322.0,25.8
+"after: 1 worker, 8 threads",64,890,0,1,24.0,2676.0,25.8
+after: 8 threads + B4 (4x CPU),1,1112,0,1,28.0,33.4,22.5
+after: 8 threads + B4 (4x CPU),2,2043,0,1,51.5,36.6,24.5
+after: 8 threads + B4 (4x CPU),4,3283,0,1,82.8,43.3,25.3
+after: 8 threads + B4 (4x CPU),8,3349,0,1,84.6,87.1,25.8
+after: 8 threads + B4 (4x CPU),16,3285,0,1,83.1,170.0,26.1
+after: 8 threads + B4 (4x CPU),32,3377,0,1,86.0,343.9,26.4
+after: 8 threads + B4 (4x CPU),64,3370,0,1,86.7,708.4,26.2
